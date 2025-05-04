@@ -61,6 +61,7 @@ _content/stuff/config.json_
  
 And this file:
 
+_content/stuff/content.md_
 ```md
 ---
 content_heading: "Content heading here"
