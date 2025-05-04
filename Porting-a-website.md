@@ -40,6 +40,7 @@ _templates/stuff.html_
 And this file:
 
 _content/stuff/config.json_
+
 ```json
 {
     "slot": "main", 
@@ -56,9 +57,10 @@ _content/stuff/config.json_
       ]
     }
   }
-``
+```
  
 And this file:
+
 ```md
 ---
 content_heading: "Content heading here"
@@ -133,5 +135,3 @@ _templates/content.html_
 
 <footer id="footer"></footer>  
 ```
-
-1
